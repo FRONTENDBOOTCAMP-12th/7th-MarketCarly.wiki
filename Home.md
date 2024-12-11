@@ -1,8 +1,14 @@
-# 바닐라 프로젝트
+# 🍦 바닐라 프로젝트
+## 태킷 프론트엔드 스쿨 12기 며**7**밤새조
 
-## 태킷 프론트엔드 스쿨 12기 며7밤새조
+### 👥 팀원 소개
+| <img src="https://avatars.githubusercontent.com/u/103652445?v=4" height=100 width=100>  | <img src="https://avatars.githubusercontent.com/u/131874861?v=4" height=100 width=100> | <img src="https://avatars.githubusercontent.com/u/107540871?v=4" height=100 width=100>  | <img src="https://avatars.githubusercontent.com/u/164002759?v=4" height=100 width=100>  | <img src=" https://avatars.githubusercontent.com/u/182604083?v=4" height=100 width=100>  |
+|:---:|:---:|:---:|:---:|:---:|
+| [서현지](https://github.com/서현지) | [이성우](https://github.com/이성우) | [박수진](https://github.com/박수진) | [이하늘](https://github.com/이하늘) | [이소민](https://github.com/이소민) |
 
+<hr />
 
+## 데일리 스크럼 캘린더
 ### (2024.12)
 |일|월|화|수|목|금|토|
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
