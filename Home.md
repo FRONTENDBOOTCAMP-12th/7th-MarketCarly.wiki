@@ -4,7 +4,7 @@
 ### 👥 팀원 소개
 | <img src="https://avatars.githubusercontent.com/u/103652445?v=4" height=100 width=100>  | <img src="https://avatars.githubusercontent.com/u/131874861?v=4" height=100 width=100> | <img src="https://avatars.githubusercontent.com/u/107540871?v=4" height=100 width=100>  | <img src="https://avatars.githubusercontent.com/u/164002759?v=4" height=100 width=100>  | <img src=" https://avatars.githubusercontent.com/u/182604083?v=4" height=100 width=100>  |
 |:---:|:---:|:---:|:---:|:---:|
-| [서현지](https://github.com/서현지) | [이성우](https://github.com/이성우) | [박수진](https://github.com/박수진) | [이하늘](https://github.com/이하늘) | [이소민](https://github.com/이소민) |
+| [서현지](https://github.com/yzz2y) | [이성우](https://github.com/Sungwoo00) | [이하늘](https://github.com/neulhi) | [이소민](https://github.com/somin2352) | [박수진](https://github.com/ififiam) |
 
 <hr />
 
