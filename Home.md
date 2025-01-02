@@ -21,4 +21,4 @@
 ### (2025.01)
 |일|월|화|수|목|금|토|
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-||||1|2|3||
+||||1|[2](https://github.com/FRONTENDBOOTCAMP-12th/7th-MarketCarly/wiki/4%EF%B8%8F%E2%83%A3-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-(25.-01.-02.-%EB%AA%A9%EC%9A%94%EC%9D%BC))|3||
